@@ -90,3 +90,5 @@ Baekjoon/Cpp
 - 트리 분할: 간선 하나를 제거한 뒤 한쪽 연결 요소 크기만 구하면 나머지는 전체에서 뺄 수 있다. [상세 노트](./Programmers/Cpp/03_Graph/01_BFS_DFS/README.md)
 
 - DP: 상태에 최적값을 저장하고 의존하는 상태가 계산된 순서로 갱신한다. [상세 노트](./Programmers/Cpp/02_Algorithm/07_DP/README.md)
+
+- 구현: 지그재그 배치를 실제 열 좌표로 바꾸고 마지막 층의 포함 여부를 판정한다. [상세 노트](./Programmers/Cpp/06_Implementation/README.md)

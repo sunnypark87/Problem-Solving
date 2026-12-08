@@ -28,3 +28,5 @@ C++로 푼 문제 모음.
 - 트리의 간선 제거 후 연결 요소 크기와 인접 리스트 탐색은 [BFS / DFS 노트](./03_Graph/01_BFS_DFS/README.md)를 참고한다.
 
 - DP의 상태 정의·경계 처리와 값 전달의 복사 공간은 [DP 노트](./02_Algorithm/07_DP/README.md)를 참고한다.
+
+- 지그재그 좌표와 마지막 층의 경계 처리는 [구현 노트](./06_Implementation/README.md), 재도전할 항목은 [미완성 목록](./07_NotCompleted/README.md)을 참고한다.
