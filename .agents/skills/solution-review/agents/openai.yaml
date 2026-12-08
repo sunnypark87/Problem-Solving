@@ -1,0 +1,4 @@
+interface:
+  display_name: "풀이 리뷰·분류"
+  short_description: "한국어 풀이 리뷰와 알고리즘별 분류, README 문제 맵·개념 요약 갱신"
+  default_prompt: "$solution-review로 이 풀이를 리뷰·개선하고 알고리즘별 폴더로 분류한 뒤 관련 README의 문제 맵과 주요 개념 요약을 갱신해줘."
