@@ -1,7 +1,7 @@
 # 📘 Problem Solving Solutions
 
 알고리즘 문제 풀이 저장소입니다. 
-백준(BOJ)과 프로그래머스의 C++ 및 JavaScript 풀이를 보관합니다.
+백준(BOJ)과 프로그래머스의 C++, Python 및 JavaScript 풀이를 보관합니다.
 C++를 주언어로 사용하며, **알고리즘 주제별**로 분류하여 관리하고 있습니다.
 
 ## 🏷️ Solved.ac Profile
@@ -78,6 +78,7 @@ Baekjoon/Cpp
 | 사이트 / 언어 | 상세 분류 |
 | --- | --- |
 | Baekjoon / C++ | [문제 맵](./Baekjoon/Cpp/README.md) |
+| Baekjoon / Python | [문제 맵](./Baekjoon/Python/README.md) |
 | Programmers / C++ | [문제 맵](./Programmers/Cpp/README.md) |
 | Programmers / JavaScript | [문제 맵](./Programmers/Javascript/README.md) |
 
