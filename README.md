@@ -93,3 +93,5 @@ Baekjoon/Cpp
 - DP: 상태에 최적값을 저장하고 의존하는 상태가 계산된 순서로 갱신한다. [상세 노트](./Programmers/Cpp/02_Algorithm/07_DP/README.md)
 
 - 구현: 지그재그 배치를 실제 열 좌표로 바꾸고 마지막 층의 포함 여부를 판정한다. [상세 노트](./Programmers/Cpp/06_Implementation/README.md)
+
+- 자료구조: 정렬 집합은 원소의 존재 여부를 갱신하면서 출력 순서도 유지한다. [맵·집합 노트](./Baekjoon/Cpp/01_DataStructure/03_Map_Set/README.md)
