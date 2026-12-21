@@ -94,4 +94,4 @@ Baekjoon/Cpp
 
 - 구현: 지그재그 배치를 실제 열 좌표로 바꾸고 마지막 층의 포함 여부를 판정한다. [상세 노트](./Programmers/Cpp/06_Implementation/README.md)
 
-- 자료구조: 정렬 집합은 원소의 존재 여부를 갱신하면서 출력 순서도 유지한다. [맵·집합 노트](./Baekjoon/Cpp/01_DataStructure/03_Map_Set/README.md)
+- 자료구조: 정렬 집합은 원소의 존재 여부를 갱신하면서 출력 순서도 유지한다. 순서가 필요 없는 첫 등장 판별은 해시 집합의 `insert().second`로 한 번에 처리한다. [맵·집합 노트](./Baekjoon/Cpp/01_DataStructure/03_Map_Set/README.md)

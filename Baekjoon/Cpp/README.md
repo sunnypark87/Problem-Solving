@@ -21,6 +21,6 @@ C++로 푼 문제 모음.
 
 ## 주요 개념 요약
 
-- 존재 여부와 정렬 순서를 함께 관리하려면 정렬 집합을 활용한다. [맵·집합 노트](./01_DataStructure/03_Map_Set/README.md)
+- 존재 여부와 정렬 순서를 함께 관리하려면 정렬 집합을, 순서 없이 첫 등장만 판별하려면 해시 집합의 `insert().second`를 활용한다. [맵·집합 노트](./01_DataStructure/03_Map_Set/README.md)
 
 - DP의 끝자리 상태 정의·공간 압축·정수 범위는 [DP 노트](./02_Algorithm/07_DP/README.md)를 참고한다.
