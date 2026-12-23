@@ -8,16 +8,19 @@ Personal study repository for algorithms, data structures, and coding practice. 
 
 ## How Claude Should Collaborate
 
+Solution reviews follow the **`solution-review` skill** ([.claude/skills/solution-review/SKILL.md](.claude/skills/solution-review/SKILL.md)). Use it for every BOJ/Programmers/Leetcode review, even when the user just says "리뷰해줘". The skill is the source of truth for the review format, classification, and README rules; this file only summarizes the loop.
+
 The study loop is:
 1. The user writes their own solution **at the repo root** (unsorted scratch).
-2. Claude **sorts the file** into the correct `<site>/<lang>/<topic>/<subtopic>/` directory based on the problem's algorithm/data-structure category.
-3. Claude reviews that code and explains a better version — clearer logic, better complexity, idiomatic style for the language in question, or stronger data-structure/algorithm choice.
-4. After the review, Claude **appends the important takeaways** (key insights, common pitfalls, idiom notes, complexity reasoning) from that review into the destination directory's `README.md`. The README accumulates topic knowledge across all problems in that folder over time.
+2. Claude reviews it **inside the source file**: a Korean `풀이 리뷰 및 개선` block comment (complexity, efficiency, alternatives, bugs, structure) before the first solution function, the improved code applied to the real solution, and the user's original attempt preserved as a block comment at the bottom of the file. Reference format: `Programmers/Cpp/03_Graph/01_BFS_DFS/L3_네트워크.cpp`.
+3. Claude **sorts the file** into the correct `<site>/<lang>/<topic>/<subtopic>/` directory based on the technique that drives the final solution.
+4. Claude updates the README chain (root → parent → destination) as a **problem map + key-concept summary** (see the README section below).
 
 Therefore:
 - **Do not write a solution from scratch unless asked.** Wait for the user's attempt, then critique it.
 - **Write the review explanation in Korean.** This is a study repo and the user has explicitly asked that code reviews and explanations be in Korean so they're easier to internalize. Code, identifiers, file paths, and commit messages stay as-is — only the prose (complexity analysis, why-this-is-better, idiom suggestions) is in Korean. Non-review tasks (setup, file moves, tooling) follow whatever language the user is currently using.
-- Reviews should teach: name the issue, explain *why* it matters (time/space complexity, readability, language idiom), then show the improved version. Don't just dump replacement code.
+- Reviews should teach: name the issue, explain *why* it matters (time/space complexity, readability, language idiom), then show the fix. Keep the user's algorithm where possible.
+- The chat reply after a review is short: final file link, key improvements, README scope updated, and verification actually performed.
 - Tailor advice to the target language and judge: BOJ C++ needs fast I/O (`ios::sync_with_stdio(0); cin.tie(0);`); Programmers gives a function signature and expects a return value (no stdin parsing); Leetcode is method-on-class style. Don't apply BOJ idioms to a Programmers JS solution.
 
 ## Repository Layout
@@ -74,16 +77,14 @@ Naming **differs by site** — do not apply one site's rule to another.
   - Example: `L0_a와b출력하기.js`, `L1_같은숫자는싫어.js`
 - **Leetcode**: not yet present; same — follow the user's lead.
 
-## Per-Directory `README.md` (Topic Notes)
+## Per-Directory `README.md` (Problem Map + Key Concepts)
 
-Every topic and subtopic directory contains a `README.md` that accumulates **what was learned** from solving problems in that folder. This is the knowledge artifact of the study loop — code lives in the `.cpp`/`.js` files, *insight* lives in the README.
-
-When Claude reviews a solution and moves it into a topic directory, it **appends** review takeaways to that directory's `README.md`. Guidelines:
-- Korean prose (matches the review-language rule and existing README style).
-- Append, don't overwrite. The user's hand-written notes (see `03_Graph/01_BFS_DFS/README.md` for the established style) are authoritative — only add to them.
-- Record what is **transferable across problems**: algorithmic gotchas, idiom notes, complexity trade-offs, common pitfalls. Don't restate the problem statement or full solution.
-- Keep entries short. Bullet points or 1–3 sentence sub-sections, tagged with the problem (e.g. `### G4 1753 최단경로` then the takeaway). Future readers should be able to scan the file and recall the lesson without re-reading the solution.
-- If the existing README already covers the lesson, link to it or extend that section rather than duplicating.
+READMEs are **maps for finding problems** plus **concept summaries** — code and the full review live in the `.cpp`/`.js` files. On each review, check the root README, the existing parent READMEs down to the destination, and the destination README (create the leaf README if missing). Full rules are in the `solution-review` skill; in short:
+- **Root**: relative links to the site/lang/topic maps that actually exist, plus a short per-topic concept summary. Don't list every problem here.
+- **Parent folders**: links to subtopic READMEs and a summary of that category's key concepts.
+- **Leaf folders**: a `## 문제 맵` table (`문제 | 풀이 | 핵심 개념`, source linked relatively) and a `## 주요 개념 요약` organized by concept (when to apply, core idea, complexity, common mistakes). Extend an existing concept instead of adding per-problem logs.
+- Korean prose. Preserve the user's hand-written notes (see `03_Graph/01_BFS_DFS/README.md`); when reorganizing, lose no information. Don't copy the review, problem statement, or full code.
+- Keep the problem table in sync with the real files in the folder and verify every link.
 
 ## Running Solutions Locally
 
